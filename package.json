@@ -1,0 +1,25 @@
+{
+	"name": "arensky",
+	"version": "0.0.0",
+	"private": true,
+	"description": "A resumable interface library that encodes signal graphs in HTML.",
+	"type": "module",
+	"workspaces": [
+		"packages/*",
+		"examples/*"
+	],
+	"scripts": {
+		"test": "node --test packages/*/test/*.test.ts",
+		"build:tasks": "node examples/tasks/build.ts",
+		"tasks": "npm run build:tasks && node examples/tasks/server.ts",
+		"typecheck": "tsc --noEmit"
+	},
+	"devDependencies": {
+		"@types/node": "^22.0.0",
+		"typescript": "^5.7.0"
+	},
+	"engines": {
+		"node": ">=22.18.0"
+	},
+	"license": "0BSD"
+}
